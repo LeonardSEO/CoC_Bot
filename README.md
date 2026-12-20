@@ -124,3 +124,7 @@ https://github.com/user-attachments/assets/3068863a-fa5a-4bef-bfb5-fb35f56ddd16
 
 ### Desktop App Demo
 https://github.com/user-attachments/assets/a0893115-0feb-4dba-ab29-756a2f422a83
+
+## License
+
+LeonardSEO’s original contributions are licensed under [MITNC-1.0](LICENSE). Upstream material remains under [MIT](LICENSE).
